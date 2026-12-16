@@ -14,7 +14,7 @@
 
 ## Ссылки
 
-... [Сайт на GitHub Pages]()
+[Сайт на GitHub Pages](https://sm-164738592.github.io/web_design_Sem5/)
 
 [Проект в Figma](https://www.figma.com/design/QrllDY6NnS284QAzaVFUkm/PrintShop)
 
@@ -36,9 +36,7 @@
 
 ## Просмотр
 
-...
-
-Сайт может быть открыт онлайн по [ссылке]().
+Сайт может быть открыт онлайн по [ссылке](https://sm-164738592.github.io/web_design_Sem5/).
 
 Локальное открытие сайта:
 1. Скачать архив репозитория на устройство (Code → Download ZIP);
