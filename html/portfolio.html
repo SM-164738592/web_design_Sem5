@@ -1,0 +1,125 @@
+<!DOCTYPE HTML>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8">
+		<title>Портфолио</title>
+		
+		<link rel="stylesheet" type="text/css" href="../css/normalize.css">
+		<link rel="stylesheet" type="text/css" href="../css/style.css">
+	</head>
+	
+	<body>
+		<header>
+			<div id="header_top">
+				<div class="container_layout">
+					<a href="index.html" id="Logo_link">
+						<img src="../src/visuals/Logo_img.svg" alt="Логотип типографии">
+						<!-- <span class="icon-Logo"></span> --> <!-- TO_DO icons EVERYWHERE -->
+						<span id="Logo_txt">Типография «Памятная»</span>
+					</a>
+					
+					<a href="services.html" class="cta">
+						<!-- <span class="do-underline">Заказать</span>--> <!-- TO_DO анимация; объединить c  &rarr;-->
+						<span class="do-underline">Оформить заказ</span>
+					</a>
+				</div>
+			</div>
+			
+			<nav>
+				<!-- <div class="container_layout" id="nav"> -->
+				<div class="container_layout" id="nav">
+					<ul class="menu">
+						<li><a href="services.html">Стикеры</a></li>
+						<li><a href="services.html">Открытки</a></li>
+						<li><a href="services.html">Календари</a></li>
+						
+						<li class="has-submenu">
+							<span class="menu_dropdown">
+								<span class="do-underline">О нас</span>
+								<span class="caret" aria-hidden="true"> ▾</span>
+							</span>
+							<ul class="submenu">
+								<li><a href="addresses_contacts.html">Адреса и контакты</a></li>
+								<li><a href="portfolio.html">Портфолио</a></li>
+							</ul>
+						</li>
+						
+					</ul>
+				</div>
+			</nav>
+		</header>
+		
+		<main>
+			<h1>Портфолио</h1>
+			<p class="Lead">Смотрите дизайн и качество печати на примерах ниже</p>
+			
+			<!-- 2 картинки-звезды-->
+			
+			
+			<div class="grid_header_link">
+				<h2>Стикеры</h2>
+				<a href="services.html" class="my-btn">Заказать стикеры</a>
+			</div>
+			<div class="grid_container-4">
+				<img src="../src/content/sticker_1.jpg" alt="1 пример стикеров" class="img_separate">
+				<img src="../src/content/sticker_3.jpg" alt="2 пример стикеров" class="img_separate">
+				<img src="../src/content/sticker_4.jpg" alt="3 пример стикеров" class="img_separate">
+			</div>
+			
+			<div class="grid_header_link">
+				<h2>Открытки</h2>
+				<a href="services.html" class="my-btn">Заказать открытки</a>
+			</div>
+			
+			<div class="grid_container-4">
+				<img src="../src/content/postcard_1.jpg" alt="1 пример открытки" class="img_separate">
+				<img src="../src/content/postcard_3.jpg" alt="2 пример открытки" class="img_separate">
+				<img src="../src/content/postcard_4.jpg" alt="3 пример открытки" class="img_separate">
+			</div>
+			
+			<div class="grid_header_link">
+				<h2>Календари</h2>
+				<a href="services.html" class="my-btn">Заказать календари</a>
+			</div>
+			
+			<div class="grid_container-4">
+				<img src="../src/content/calendar_1.jpg" alt="1 пример календаря" class="img_separate">
+				<img src="../src/content/calendar_3.jpg" alt="2 пример календаря" class="img_separate">
+				<img src="../src/content/calendar_4.jpg" alt="3 пример календаря" class="img_separate">
+			</div>
+		</main>
+		
+		
+		
+		<footer id="footer">
+			<div class = "container_layout no-gap">
+				<div class = "my-col-6">
+					<p class = "Lead">&copy; Типография «Памятная»</p>
+					<p class = "Lead">ООО «ПАМЯТНАЯ ТИПОГРАФИЯ»<br>ОГРН: 1117847410713, ИНН: 7804469758</p>
+				</div>
+				
+				<div class = "my-col-3">
+					<button id="copyPhone">
+						<img src="../src/visuals/icon_phone_medium.svg" alt="Иконка телефона">
+						<span class="interactive_L">+7 (777) 777-77-77</span>
+					</button>
+					
+					<button id="copyMail">
+						<img src="../src/visuals/icon_mail_medium.svg" alt="Иконка почты">
+						<span class="interactive_L">print@pamyatnaya.ru</span>
+					</button>
+				</div>
+				
+				<div class = "my-col-3">
+					<p class = "Lead">Мы в соцсетях:</p>
+					<div class = "content_container icons_row">
+						<a href="https://vk.ru/typeschool" target="_blank" class="social-icon">
+							<img class="social-icon__mono"  src="../src/visuals/vk_Logo_mono.svg"  alt="Иконка Вк монохромная">
+							<img class="social-icon__color" src="../src/visuals/vk_Logo_color.svg" alt="Иконка Вк цветная">
+						</a>
+					</div>
+				</div>
+			</div>
+		</footer>
+	</body>
+</html>

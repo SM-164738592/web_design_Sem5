@@ -1,0 +1,181 @@
+<!DOCTYPE HTML>
+<html lang="ru">
+	<head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1">
+		<title>Отправка заказа</title>
+		
+		<!--<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX" crossorigin="anonymous">-->
+		<link rel="stylesheet" type="text/css" href="../css/bootstrap.min.css">
+		<link rel="stylesheet" type="text/css" href="../css/style.css">
+	</head>
+	
+	<body>
+		<header>
+			<div id="header_top">
+				<div class="container_layout">
+					<a href="index.html" id="Logo_link">
+						<img src="../src/visuals/Logo_img.svg" alt="Логотип типографии">
+						<!-- <span class="icon-Logo"></span> --> <!-- TO_DO icons EVERYWHERE -->
+						<span id="Logo_txt">Типография «Памятная»</span>
+					</a>
+					
+					<a href="services.html" class="cta">
+						<!-- <span class="do-underline">Заказать</span>--> <!-- TO_DO анимация; объединить c  &rarr;-->
+						<span class="do-underline">Оформить заказ</span>
+					</a>
+				</div>
+			</div>
+			
+			<nav>
+				<div class="container_layout" id="nav">
+					<ul class="menu">
+						<li><a href="services.html">Стикеры</a></li>
+						<li><a href="services.html">Открытки</a></li>
+						<li><a href="services.html">Календари</a></li>
+						
+						<li class="has-submenu">
+							<span class="menu_dropdown">
+								<span class="do-underline">О нас</span>
+								<span class="caret" aria-hidden="true"> ▾</span>
+							</span>
+							<ul class="submenu">
+								<li><a href="addresses_contacts.html">Адреса и контакты</a></li>
+								<li><a href="portfolio.html">Портфолио</a></li>
+							</ul>
+						</li>
+						
+					</ul>
+				</div>
+			</nav>
+		</header>
+		
+		<main>
+		<div class="container d-flex flex-wrap">
+			<div class="col-8">
+				<article class="basket">
+					<div class="basket__fixed-content">
+					
+					<div class="grid_header_link">
+						<div class="inline_double_container--baseline basket_header">
+							<h2 class="my-card superb_underline">Собранные заказы</h2>
+							<span class="m_normal cost-basket">1800 руб.</span>
+						</div>
+						<a href="services.html"><span class="m_normal">⟵ </span><span class="my-btn">Редактировать заказы</span></a>
+					</div>
+					
+					
+					<div class="row mt-3">
+						<div class="col-3">
+							<h3 class="my-card_h3">Наименование</h3>
+							<hr class="hr_light">
+							<p class="o-pos-1__name s_normal table_position">Открытка A6</p>
+							<hr class="hr_light">
+							<p class="o-pos-1__name s_normal table_position">Открытка A6</p>
+						</div>
+						
+						<div class="col-3">
+							<h3 class="my-card_h3">Количество</h3>
+							<hr class="hr_light">
+							<p class="o-pos-1__name s_normal table_position">2 шт.</p>
+							<hr class="hr_light">
+							<p class="o-pos-1__name s_normal table_position">1 шт.</p>
+						</div>
+						
+						<div class="col-3">
+							<h3 class="my-card_h3">Стоимость за шт.</h3>
+							<hr class="hr_light">
+							<p class="o-pos-1__name s_normal text-right table_position">600 руб.</p>
+							<hr class="hr_light">
+							<p class="o-pos-1__name s_normal text-right table_position">600 руб.</p>
+						</div>
+						
+						<div class="col-3">
+							<h3 class="my-card_h3">Стоимость позиции</h3>
+							<hr class="hr_light">
+							<p class="o-pos-1__name s_normal text-right table_position">1200 руб.</p>
+							<hr class="hr_light">
+							<p class="o-pos-1__name s_normal text-right table_position">600 руб.</p>
+						</div>
+					</div>
+					
+					<hr class="hr_bold">
+					<h2 class="my-card superb_underline">Заказ дизайна</h2>
+					<div class="row mt-3">
+						<div class="col-3">
+							<h3 class="my-card_h3">Наименование</h3>
+							<hr class="hr_light">
+							<p class="o-pos-1__name s_normal table_position">Календарь перекидной</p>
+						</div>
+						
+						<div class="col-3">
+							<h3 class="my-card_h3">Количество</h3>
+							<hr class="hr_light">
+							<p class="o-pos-1__name s_normal table_position">2 шт.</p>
+						</div>
+					</div>
+					
+					</div>
+				</article>
+			</div>
+			
+			
+			<div class="col-4">
+				<h1>Отправка заказа</h1>
+				<p class="m_normal">Отправляя заполненную форму ниже, Вы даёте согласие на обработку Ваших персональных данных</p>
+				
+				<form class="user-form">
+					<input type="text" id="form__name" class="form-control" placeholder="* Имя" aria-label="Имя" minlength="2" maxlength="30" required />
+					<input type="email" id="form__email" class="form-control" placeholder="* Электронная почта" aria-label="Электронная почта" required />
+					<input type="tel" id="form__tel" class="form-control" placeholder="Телефон" aria-label="Номер телефона" pattern="\+7\s?\d{10}"/>
+				</form>
+				
+				<div class="text-end"> <!-- Bootstrap -->
+					<button type="submit" id="sendForm" class="btn_w_bg">
+						<img class="arrow__arc" src="../src/visuals/arrow_arc.svg" alt="Стрелка">
+						Отправить заказ
+					</button>
+				</div>
+				
+			</div>
+		</div>
+		</main>
+		
+		
+		
+		<footer id="footer">
+			<div class = "container_layout no-gap">
+				<div class = "my-col-6">
+					<p class = "Lead">&copy; Типография «Памятная»</p>
+					<p class = "Lead">ООО «ПАМЯТНАЯ ТИПОГРАФИЯ»<br>ОГРН: 1117847410713, ИНН: 7804469758</p>
+				</div>
+				
+				<div class = "my-col-3">
+					<button id="copyPhone">
+						<img src="../src/visuals/icon_phone_medium.svg" alt="Иконка телефона">
+						<span class="interactive_L">+7 (777) 777-77-77</span>
+					</button>
+					
+					<button id="copyMail">
+						<img src="../src/visuals/icon_mail_medium.svg" alt="Иконка почты">
+						<span class="interactive_L">print@pamyatnaya.ru</span>
+					</button>
+				</div>
+				
+				<div class = "my-col-3">
+					<p class = "Lead">Мы в соцсетях:</p>
+					<div class = "content_container icons_row">
+						<a href="https://vk.ru/typeschool" target="_blank" class="social-icon">
+							<img class="social-icon__mono"  src="../src/visuals/vk_Logo_mono.svg"  alt="Иконка Вк монохромная">
+							<img class="social-icon__color" src="../src/visuals/vk_Logo_color.svg" alt="Иконка Вк цветная">
+						</a>
+					</div>
+				</div>
+			</div>
+		</footer>
+		
+		<!--<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js" integrity="sha384-WyOxWvTyr1QaMPfiPJSv76iReVthorl5uWlFtZPyK0IEB0hGzo9y5Bp9mYanr8Bu" crossorigin="anonymous"></script>-->
+		<script src="../js/bootstrap.bundle.min.js"></script>
+		<script src="../js/script_basic.js"></script>
+	</body>
+</html>
