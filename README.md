@@ -5,5 +5,14 @@
 
 Сайт с каталогом услуг типографии и возможностью их онлайн-заказа. Целевая аудитория – люди 25-35 лет, которые хотят заказать памятную печатную продукцию для своих близких и ищут для этого надежную типографию.
 
-[Сайт на GitHub Pages](URL)
+[Сайт на GitHub Pages](),
 [Проект в Figma](https://www.figma.com/design/QrllDY6NnS284QAzaVFUkm/PrintShop)
+
+| Страница  | HTML-файл | Технология |
+| --------- | ----------|------------|
+| Главная | index.html | CSS Flexbox |
+| Портфолио  | portfolio.html | CSS Grid |
+| Адреса и контакты  | addresses_contacts.html | CSS Grid |
+| Отправка заказа | contacts_form.html | Bootstrap |
+
+///
